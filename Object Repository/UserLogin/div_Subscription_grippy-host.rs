@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Subscription_grippy-host</name>
+   <tag></tag>
+   <elementGuidId>89058243-48e9-400c-bb64-4203b554bd59</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//ins[2]/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.grippy-host</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>d9cd38fc-3570-47a7-9c34-a3e71ccd0fe2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>grippy-host</value>
+      <webElementGuid>80d35e2a-8133-4e4d-8538-3b20be745ddf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/ins[@class=&quot;adsbygoogle adsbygoogle-noablate&quot;]/div[@class=&quot;grippy-host&quot;]</value>
+      <webElementGuid>7310b870-086b-4b3b-bcf6-9a1318084dea</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ins[2]/div</value>
+      <webElementGuid>bdfb27bb-88d8-4c2a-9719-dd5fc28f4809</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
